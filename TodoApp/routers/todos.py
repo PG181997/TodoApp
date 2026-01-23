@@ -1,5 +1,5 @@
-from typing import Annotated, final
-from fastapi import APIRouter, Depends, FastAPI, HTTPException, Path, status
+from typing import Annotated
+from fastapi import APIRouter, Depends, HTTPException, Path, status
 from pydantic import BaseModel, Field
 from database import SessinLocal
 from sqlalchemy.orm import Session
